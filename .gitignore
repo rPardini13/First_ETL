@@ -1,0 +1,5 @@
+# banco gerado pelo script
+*.duckdb
+
+# cache do Python
+__pycache__/
