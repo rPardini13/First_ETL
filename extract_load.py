@@ -20,7 +20,7 @@ def extrair():
 # ========= LOAD ===========
 
 def carregar(dados):
-    con = duckdb.connect("BANCO")
+    con = duckdb.connect(BANCO)
     con.execute("""
         CREATE OR REPLACE TABLE raw_dolar (
             data VARCHAR,
